@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VISIOGUARD - Detecção Inteligente de EPIs</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="cursor"></div>
+    <div class="cursor2"></div>
+
+    <header class="header">
+        <div class="logo">
+            <i class="fas fa-shield-alt"></i>
+            <span>VISIOGUARD</span>
+        </div>
+        <nav class="nav">
+            <a href="#problema" class="nav-link">Problema</a>
+            <a href="#solucao" class="nav-link">Solução</a>
+            <a href="#beneficios" class="nav-link">Benefícios</a>
+            <a href="#contato" class="nav-link">Contato</a>
+        </nav>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span>🚀 Tecnologia de Ponta</span>
+            </div>
+            <h1 class="hero-title">
+                Detecção <span class="gradient-text">Inteligente</span> de EPIs
+            </h1>
+            <p class="hero-desc">
+                Monitore automaticamente capacetes, luvas, óculos e coletes em tempo real com IA.
+            </p>
+            <div class="hero-buttons">
+                <a href="#contato" class="btn-primary btn-whatsapp" onclick="openWhatsApp()">
+                    <i class="fab fa-whatsapp"></i>
+                    Solicitar Demo Grátis
+                </a>
+                <a href="#solucao" class="btn-secondary">
+                    Ver Funcionalidades
+                </a>
+            </div>
+        </div>
+        <div class="hero-particles">
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+        </div>
+    </section>
+
+    <section id="problema" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">O Problema Atual</h2>
+                <p class="section-subtitle">Fiscalização manual não é mais suficiente</p>
+            </div>
+            <div class="problem-stats">
+                <div class="stat">
+                    <div class="stat-number" data-target="85">85%</div>
+                    <p>Acidentes por falta de EPI</p>
+                </div>
+                <div class="stat">
+                    <div class="stat-number" data-target="40">40h</div>
+                    <p>Perdidas por semana</p>
+                </div>
+                <div class="stat">
+                    <div class="stat-number" data-target="70">70%</div>
+                    <p>Não detectados manualmente</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="solucao" class="section solution">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nossa Solução</h2>
+                <p class="section-subtitle">IA + Visão Computacional em tempo real</p>
+            </div>
+            <div class="cards-grid">
+                <div class="card feature-card">
+                    <div class="card-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>📷 Monitoramento 24/7</h3>
+                    <p>Câmeras analisam todos os trabalhadores em tempo real com precisão de 99%.</p>
+                </div>
+                <div class="card feature-card">
+                    <div class="card-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>🤖 IA Avançada</h3>
+                    <p>Modelos treinados detectam capacetes, luvas, óculos e coletes automaticamente.</p>
+                </div>
+                <div class="card feature-card">
+                    <div class="card-icon">
+                        <i class="fas fa-bell"></i>
+                    </div>
+                    <h3>⚠️ Alertas Instantâneos</h3>
+                    <p>Notificações em tempo real para supervisores via WhatsApp e Dashboard.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="beneficios" class="section benefits">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Resultados Esperados</h2>
+                <p class="section-subtitle">Transforme a segurança da sua empresa</p>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <div class="benefit-icon">📉</div>
+                    <h3>-92% Acidentes</h3>
+                    <p>Redução em 6 meses</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">⏰</div>
+                    <h3>Monitoramento 24h</h3>
+                    <p>Sem pausas, sem falhas humanas</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">💰</div>
+                    <h3>-67% Custos</h3>
+                    <p>ROI em menos de 3 meses</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">✅</div>
+                    <h3>100% Conformidade</h3>
+                    <p>Normas NR-6 e NR-33 atendidas</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="section contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-text">
+                    <h2>Pronto para Revolucionar sua Segurança?</h2>
+                    <p>Agende uma demonstração gratuita e veja o sistema funcionando na sua empresa.</p>
+                    <div class="contact-info">
+                        <div class="info-item">
+                            <i class="fas fa-phone"></i>
+                            <span>(82) 987418693</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>contato@visioguard.com.br</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <a href="82987418693" class="btn-primary btn-whatsapp btn-large" onclick="openWhatsApp()">
+                        <i class="fab fa-whatsapp"></i>
+                        Falar com Especialista Agora
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 EPI Vision. Transformando segurança com IA.</p>
+        </div>
+    </footer>
+
+    <script src="scripty.js"></script>
+</body>
+</html>
